@@ -1,5 +1,5 @@
 {
-  "fetched_at_kst": "2026-12-25 06:05:01",
+  "fetched_at_kst": "2026-12-25 06:10:00",
   "note": "price = 조회 시점의 정규장 가격 (장 마감 후 조회 = 정규장 종가). ext_price = 프리/애프터마켓 가격. change_rate = 직전 정규장 종가 대비",
   "prices": {
     "^IXIC": {
@@ -138,7 +138,7 @@
       "price": 106.064,
       "change": -0.306,
       "change_rate": -0.29,
-      "traded_at": "2026-12-25T05:54:59+09:00",
+      "traded_at": "2026-12-25T06:00:00+09:00",
       "market_status": null,
       "ext_session": null,
       "ext_price": null,
@@ -148,10 +148,10 @@
     "KRW=X": {
       "name": "원달러환율",
       "group": "지수",
-      "price": 1333.23,
-      "change": -3.1,
-      "change_rate": -0.23,
-      "traded_at": "2026-12-25T06:04:34+09:00",
+      "price": 1333.16,
+      "change": -3.17,
+      "change_rate": -0.24,
+      "traded_at": "2026-12-25T06:09:37+09:00",
       "market_status": null,
       "ext_session": null,
       "ext_price": null,
@@ -200,10 +200,10 @@
     "BTC-USD": {
       "name": "비트코인",
       "group": "지수",
-      "price": 48496.99,
-      "change": 1498.2048,
-      "change_rate": 3.19,
-      "traded_at": "2026-12-25T06:05:00+09:00",
+      "price": 48411.58,
+      "change": 1412.7948,
+      "change_rate": 3.01,
+      "traded_at": "2026-12-25T06:10:02+09:00",
       "market_status": null,
       "ext_session": null,
       "ext_price": null,
@@ -232,7 +232,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 207.04,
+      "ext_price": 207.3,
       "naver_name": "팔란티어 테크놀로지스",
       "source": "네이버 (PLTR.O)"
     },
@@ -245,7 +245,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 140.79,
+      "ext_price": 140.76,
       "naver_name": "엔비디아",
       "source": "네이버 (NVDA.O)"
     },
@@ -258,7 +258,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 154.73,
+      "ext_price": 154.74,
       "naver_name": "스페이스X",
       "source": "네이버 (SPCX.O)"
     },
@@ -284,7 +284,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 65.56,
+      "ext_price": 65.58,
       "naver_name": "넷플릭스",
       "source": "네이버 (NFLX.O)"
     },
@@ -310,7 +310,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 56.53,
+      "ext_price": 56.52,
       "naver_name": "코어위브",
       "source": "네이버 (CRWV.O)"
     },
@@ -323,7 +323,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 11.53,
+      "ext_price": 11.51,
       "naver_name": "GraniteShares 2x Long NVDA Daily ETF",
       "source": "네이버 (NVDL.O)"
     },
@@ -362,7 +362,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 10.66,
+      "ext_price": 10.68,
       "naver_name": "리게티 컴퓨팅",
       "source": "네이버 (RGTI.O)"
     },
@@ -375,7 +375,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 2.35,
+      "ext_price": 2.36,
       "naver_name": "실스크",
       "source": "네이버 (LAES.O)"
     },
@@ -388,7 +388,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 4.87,
+      "ext_price": 4.88,
       "naver_name": "GraniteShares 2x Long INTC Daily ETF",
       "source": "네이버 (INTW.O)"
     },
@@ -401,7 +401,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 396.05,
+      "ext_price": 396.21,
       "naver_name": "브로드컴",
       "source": "네이버 (AVGO.O)"
     },
@@ -414,7 +414,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 159.35,
+      "ext_price": 159.41,
       "naver_name": "마벨 테크놀로지 그룹",
       "source": "네이버 (MRVL.O)"
     },
@@ -427,7 +427,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 56.6,
+      "ext_price": 56.61,
       "naver_name": "인텔",
       "source": "네이버 (INTC.O)"
     },
@@ -440,7 +440,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 345.55,
+      "ext_price": 345.61,
       "naver_name": "애플",
       "source": "네이버 (AAPL.O)"
     },
@@ -453,7 +453,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 464.75,
+      "ext_price": 464.72,
       "naver_name": "마이크로소프트",
       "source": "네이버 (MSFT.O)"
     },
@@ -479,7 +479,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 292.09,
+      "ext_price": 291.88,
       "naver_name": "알파벳 Class A",
       "source": "네이버 (GOOGL.O)"
     },
@@ -492,7 +492,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 735.75,
+      "ext_price": 735.52,
       "naver_name": "메타",
       "source": "네이버 (META.O)"
     },
@@ -505,7 +505,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 392.26,
+      "ext_price": 392.25,
       "naver_name": "테슬라",
       "source": "네이버 (TSLA.O)"
     },
@@ -531,7 +531,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 757.25,
+      "ext_price": 757.03,
       "naver_name": "마이크론 테크놀로지",
       "source": "네이버 (MU.O)"
     },
@@ -557,7 +557,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 346.42,
+      "ext_price": 346.55,
       "naver_name": "TSMC ADR",
       "source": "네이버 (TSM)"
     },
@@ -570,7 +570,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 1342.1,
+      "ext_price": 1343.55,
       "naver_name": "ASML 홀딩 ADR",
       "source": "네이버 (ASML.O)"
     },
@@ -596,7 +596,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 27.45,
+      "ext_price": 27.39,
       "naver_name": "슈퍼 마이크로 컴퓨터",
       "source": "네이버 (SMCI.O)"
     },
@@ -739,7 +739,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 55.98,
+      "ext_price": 55.96,
       "naver_name": "로켓 랩",
       "source": "네이버 (RKLB.O)"
     },
@@ -752,7 +752,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 27.89,
+      "ext_price": 27.88,
       "naver_name": "AST 스페이스모바일",
       "source": "네이버 (ASTS.O)"
     },
@@ -765,7 +765,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 2.99,
+      "ext_price": 3.0,
       "naver_name": "뉴스케일 파워",
       "source": "네이버 (SMR)"
     },
@@ -816,8 +816,8 @@
       "change_rate": 0.81,
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
-      "ext_session": null,
-      "ext_price": null,
+      "ext_session": "AFTER_MARKET",
+      "ext_price": 312.0,
       "naver_name": "제이피모간체이스",
       "source": "네이버 (JPM)"
     },
@@ -829,8 +829,8 @@
       "change_rate": 1.51,
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
-      "ext_session": null,
-      "ext_price": null,
+      "ext_session": "AFTER_MARKET",
+      "ext_price": 448.49,
       "naver_name": "비자",
       "source": "네이버 (V)"
     },
@@ -882,7 +882,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 64.95,
+      "ext_price": 64.87,
       "naver_name": "스트래티지",
       "source": "네이버 (MSTR.O)"
     },
@@ -895,7 +895,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 76.02,
+      "ext_price": 76.17,
       "naver_name": "로빈후드",
       "source": "네이버 (HOOD.O)"
     },
@@ -1038,7 +1038,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 61.48,
+      "ext_price": 61.55,
       "naver_name": "우버",
       "source": "네이버 (UBER.K)"
     },
@@ -1064,7 +1064,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 739.51,
+      "ext_price": 739.5,
       "naver_name": "State Street SPDR S&P 500 ETF Trust",
       "source": "네이버 (SPY)"
     },
@@ -1077,7 +1077,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 141.0,
+      "ext_price": 141.04,
       "naver_name": "iShares Semiconductor ETF",
       "source": "네이버 (SOXX.O)"
     },
@@ -1090,7 +1090,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 54.14,
+      "ext_price": 54.18,
       "naver_name": "ProShares UltraPro QQQ",
       "source": "네이버 (TQQQ.O)"
     },
@@ -1103,7 +1103,7 @@
       "traded_at": "2026-12-24T16:00:00-05:00",
       "market_status": "CLOSE",
       "ext_session": "AFTER_MARKET",
-      "ext_price": 38.27,
+      "ext_price": 38.31,
       "naver_name": "Direxion Daily Semiconductor Bull 3X ETF",
       "source": "네이버 (SOXL.K)"
     }
