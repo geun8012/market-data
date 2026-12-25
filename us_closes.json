@@ -1,5 +1,5 @@
 {
-  "fetched_at_kst": "2026-12-26 06:25:01",
+  "fetched_at_kst": "2026-12-26 06:30:01",
   "note": "price = 조회 시점의 정규장 가격 (장 마감 후 조회 = 정규장 종가). ext_price = 프리/애프터마켓 가격. change_rate = 직전 정규장 종가 대비",
   "prices": {
     "^IXIC": {
@@ -148,10 +148,10 @@
     "KRW=X": {
       "name": "원달러환율",
       "group": "지수",
-      "price": 1332.76,
-      "change": -3.49,
+      "price": 1332.75,
+      "change": -3.5,
       "change_rate": -0.26,
-      "traded_at": "2026-12-26T06:24:25+09:00",
+      "traded_at": "2026-12-26T06:29:54+09:00",
       "market_status": null,
       "ext_session": null,
       "ext_price": null,
@@ -200,10 +200,10 @@
     "BTC-USD": {
       "name": "비트코인",
       "group": "지수",
-      "price": 49488.94,
-      "change": 301.4439,
-      "change_rate": 0.61,
-      "traded_at": "2026-12-26T06:25:04+09:00",
+      "price": 49685.9,
+      "change": 498.4039,
+      "change_rate": 1.01,
+      "traded_at": "2026-12-26T06:30:00+09:00",
       "market_status": null,
       "ext_session": null,
       "ext_price": null,
