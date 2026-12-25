@@ -1,5 +1,5 @@
 {
-  "fetched_at_kst": "2026-12-25 15:25:01",
+  "fetched_at_kst": "2026-12-25 15:30:01",
   "note": "close = 조회 시점 가격 (장중 조회=현재가, 15:30~15:40 조회=정규장 종가, 15:40 이후=NXT 애프터마켓 섞일 수 있음). change_rate = 전일 정규장 종가 대비",
   "prices": {
     "KOSPI": {
@@ -57,11 +57,11 @@
     "USDKRW": {
       "name": "원달러환율",
       "group": "지수",
-      "traded_at": "2026-12-25T15:24:25+09:00",
+      "traded_at": "2026-12-25T15:29:42+09:00",
       "market_status": null,
-      "close": 1334.06,
-      "change": -2.19,
-      "change_rate": -0.16,
+      "close": 1335.67,
+      "change": -0.58,
+      "change_rate": -0.04,
       "after_hours_session": null,
       "after_hours_price": null,
       "naver_name": null,
